@@ -1,0 +1,29 @@
+﻿<Window x:Class="Lot_decide.pages.NewEdit"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Lot_decide.pages"
+        mc:Ignorable="d"
+        Title="NewEdit" Height="470" Width="350">
+    <Grid>
+        <StackPanel>
+            <TextBlock Text="ロット番号を入力してください" FontSize="20" Margin="20,10,0,5" />
+            <TextBox Name="Lot"  Width="300" Margin="2" FontSize="20" KeyDown="Lot_KeyDown" />
+            <ListBox x:Name="listBox" ItemsSource="{Binding Items}" Height="300" Width="300" Margin="2" >
+            <ListBox.ItemTemplate>
+                <DataTemplate>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="{Binding}" Width="150" Margin="5"/>
+                        <Button Content="削除" Click="DeleteButton_Click"/>
+                    </StackPanel>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+            <StackPanel Grid.Column="1" Orientation="Horizontal" Margin="150,10,0,5">
+                <Button Content="キャンセル" Margin="2" Width="85" FontSize="20" Click="Button_Click" />
+                <Button Content="作成" Margin="2" Width="85" FontSize="20" Click="Button_Click" />
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>

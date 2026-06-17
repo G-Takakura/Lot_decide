@@ -1,0 +1,18 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="Lot_decide" GeneratedClassName="default">
+  <Profiles />
+  <Settings>
+    <Setting Name="OutFileRoute" Type="System.String" Scope="User">
+      <Value Profile="(Default)">C:\ijp</Value>
+    </Setting>
+    <Setting Name="ConfigFileRoute" Type="System.String" Scope="User">
+      <Value Profile="(Default)">C:\IJP_SETTINGS</Value>
+    </Setting>
+    <Setting Name="CheakTypeStatus" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="MemberFileRoute" Type="System.String" Scope="User">
+      <Value Profile="(Default)">C:\IJP_SETTINGS\MEMBER\menber.txt</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

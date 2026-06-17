@@ -1,0 +1,141 @@
+﻿<UserControl x:Class="Lot_decide.test"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Lot_decide"
+             mc:Ignorable="d" 
+                         d:DesignHeight="1122.51" d:DesignWidth="793.7">
+    <UserControl.Resources>
+        <Style x:Key="Line1" TargetType="Line">
+            <Setter Property="StrokeThickness" Value="1.3"/>
+            <Setter Property="Stroke" Value="Black"/>
+        </Style>
+    </UserControl.Resources>
+    <Grid>
+        <Canvas  Background="White">
+            <!--横線-->
+            <Line X1="2.1cm" X2="12.5cm" Y1="1.5cm" Y2="1.5cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="1.7cm" Y2="1.7cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="2.6cm" Y2="2.6cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="3.5cm" Y2="3.5cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="4.4cm" Y2="4.4cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="4.6cm" Y2="4.6cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="5.3cm" Y2="5.3cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="5.8cm" Y2="5.8cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="6.3cm" Y2="6.3cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="6.8cm" Y2="6.8cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="7.3cm" Y2="7.3cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="7.8cm" Y2="7.8cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="8.3cm" Y2="8.3cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="8.8cm" Y2="8.8cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="9.3cm" Y2="9.3cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="9.8cm" Y2="9.8cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="10.3cm" Y2="10.3cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="10.8cm" Y2="10.8cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="11.3cm" Y2="11.3cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="11.8cm" Y2="11.8cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="12.3cm" Y2="12.3cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="12.8cm" Y2="12.8cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="13.3cm" Y2="13.3cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="13.8cm" Y2="13.8cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="14.3cm" Y2="14.3cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="14.8cm" Y2="14.8cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="15.3cm" Y2="15.3cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="15.8cm" Y2="15.8cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="16.3cm" Y2="16.3cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="16.8cm" Y2="16.8cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="17.3cm" Y2="17.3cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="17.8cm" Y2="17.8cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="18.3cm" Y2="18.3cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="18.8cm" Y2="18.8cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="19.3cm" Y2="19.3cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="19.8cm" Y2="19.8cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="20.3cm" Y2="20.3cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="20.8cm" Y2="20.8cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="21.3cm" Y2="21.3cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="21.8cm" Y2="21.8cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="22.3cm" Y2="22.3cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="22.8cm" Y2="22.8cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="23.3cm" Y2="23.3cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="23.8cm" Y2="23.8cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="24.3cm" Y2="24.3cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="24.8cm" Y2="24.8cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="25.3cm" Y2="25.3cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="25.4cm" Y2="25.4cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="20cm" Y1="27.983cm" Y2="27.983cm" Style="{StaticResource Line1}"/>
+
+
+
+            <!--縦線-->
+            <Line X1="2cm" X2="2cm" Y1="1.683cm" Y2="4.417cm" Style="{StaticResource Line1}"/>
+            <Line X1="4.8cm" X2="4.8cm" Y1="1.683cm" Y2="4.417cm" Style="{StaticResource Line1}"/>
+            <Line X1="12.7cm" X2="12.7cm" Y1="1.683cm" Y2="4.4cm" Style="{StaticResource Line1}"/>
+            <Line X1="15cm" X2="15cm" Y1="1.683cm" Y2="4.4cm" Style="{StaticResource Line1}"/>
+            <Line X1="20cm" X2="20cm" Y1="1.683cm" Y2="4.417cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="2cm" Y1="4.583cm" Y2="25.317cm" Style="{StaticResource Line1}"/>
+            <Line X1="3cm" X2="3cm" Y1="4.583cm" Y2="25.317cm" Style="{StaticResource Line1}"/>
+            <Line X1="5cm" X2="5cm" Y1="4.583cm" Y2="25.317cm" Style="{StaticResource Line1}"/>
+            <Line X1="7cm" X2="7cm" Y1="4.583cm" Y2="25.317cm" Style="{StaticResource Line1}"/>
+            <Line X1="10.5cm" X2="10.5cm" Y1="4.583cm" Y2="25.317cm" Style="{StaticResource Line1}"/>
+            <Line X1="16.5cm" X2="16.5cm" Y1="4.583cm" Y2="25.317cm" Style="{StaticResource Line1}"/>
+            <Line X1="20cm" X2="20cm" Y1="4.583cm" Y2="25.317cm" Style="{StaticResource Line1}"/>
+            <Line X1="2cm" X2="2cm" Y1="25.383cm" Y2="28cm" Style="{StaticResource Line1}"/>
+            <Line X1="10.5cm" X2="10.5cm" Y1="25.383cm" Y2="28cm" Style="{StaticResource Line1}"/>
+            <Line X1="20cm" X2="20cm" Y1="25.383cm" Y2="28cm" Style="{StaticResource Line1}"/>
+
+
+            <!--文字列-->
+            <TextBlock Text="出荷検査表 OUT-GOING INSPECTION SHEET"  Margin="2.1cm,0.8cm"  FontSize="20"/>
+            <TextBlock Text="("  Margin="17.5cm,0.4cm"  FontSize="13"/>
+            <TextBlock Text="/"  Margin="18.25cm,0.4cm"  FontSize="13"/>
+            <TextBlock Text=")"  Margin="19cm,0.4cm"  FontSize="13"/>
+            <TextBlock Text="客先名"  Margin="2.2cm,1.8cm"  FontSize="13"/>
+            <TextBlock Text="CUSTOMER"  Margin="2.2cm,2.1cm"  FontSize="13"/>
+            <TextBlock Text="型名"  Margin="2.2cm,2.7cm"  FontSize="13"/>
+            <TextBlock Text="MODEL No."  Margin="2.2cm,3cm"  FontSize="13"/>
+            <TextBlock Text="仕様書No."  Margin="2.2cm,3.6cm"  FontSize="13"/>
+            <TextBlock Text="SPEC No."  Margin="2.2cm,3.9cm"  FontSize="13"/>
+            <TextBlock Text="検査日"  Margin="12.9cm,1.8cm"  FontSize="13"/>
+            <TextBlock Text="DATE"  Margin="12.9cm,2.1cm"  FontSize="13"/>
+            <TextBlock Text="温度"  Margin="12.9cm,2.7cm"  FontSize="13"/>
+            <TextBlock Text="TEMP"  Margin="12.9cm,3cm"  FontSize="13"/>
+            <TextBlock Text="25℃"  Margin="15.2cm,2.7cm"  FontSize="18"/>
+            <TextBlock Text="湿度"  Margin="12.9cm,3.6cm"  FontSize="13"/>
+            <TextBlock Text="RH"  Margin="12.9cm,3.9cm"  FontSize="13"/>
+            <TextBlock Text="-%"  Margin="15.2cm,3.6cm"  FontSize="18"/>
+
+            <!--グリッド内部-->
+            <TextBlock Text="No."  Margin="2.2cm,4.8cm"  FontSize="13"/>
+           
+            <TextBlock Text="Lot No."  Margin="3.1cm,4.8cm"  FontSize="13"/>
+            <TextBlock Text="平均抵抗値"  Margin="5.1cm,4.63cm"  FontSize="10"/>
+            <TextBlock Text="AVERAGE"  Margin="5.1cm,4.9cm"  FontSize="7"/>
+            <TextBlock Text="RESISTANCE"  Margin="5.1cm,5.07cm"  FontSize="7"/>
+            <TextBlock Text="印字条件"  Margin="8.1cm,4.63cm"  FontSize="13"/>
+            <TextBlock Text="PRINTING CONDITIONS"  Margin="7.8cm,5.07cm"  FontSize="7"/>
+            <TextBlock Text="備考"  Margin="13cm,4.63cm"  FontSize="13"/>
+            <TextBlock Text="REMARKS"  Margin="12.95cm,5.07cm"  FontSize="7"/>
+            <!--フッター-->
+            <TextBlock Text="検査項目　RESULT OF INSPECTION"  Margin="2.2cm,25.5cm"  FontSize="13"/>
+            <TextBlock Text="1.光学検査 OPTICAL INSPECTION[OK]"  Margin="2.5cm,25.9cm"  FontSize="13"/>
+            <TextBlock Text="2.外観検査 VISUAL INSPECTION[OK]"  Margin="2.5cm,26.3cm"  FontSize="13"/>
+            <TextBlock Text="3.印字測定 PRINT MEASUREMENT[OK]"  Margin="2.5cm,26.7cm"  FontSize="13"/>
+            <TextBlock Text="(OPTICAL  DENSITY)"  Margin="2.7cm,27.cm"  FontSize="13"/>
+            
+            <TextBlock Text="印字条件　PRINTING CONDITON"  Margin="10.7cm,25.5cm"  FontSize="13"/>
+            <TextBlock Text="1.印加電圧 VH(H)"  Margin="10.9cm,25.9cm"  FontSize="13"/>
+            <TextBlock Text="2.印加パルス電圧　P,WIDTH(ms)"  Margin="10.9cm,26.3cm"  FontSize="13"/>
+            <TextBlock Text="3.抵抗値コード"  Margin="10.9cm,26.7cm"  FontSize="13"/>
+            <TextBlock Text="4.ランク分け"  Margin="10.9cm,27.1cm"  FontSize="13"/>
+            <TextBlock Text="5.ロータリーコード"  Margin="10.9cm,27.5cm"  FontSize="13"/>
+            
+            <!--設定値-->
+            <Canvas x:Name="myCanvas" IsHitTestVisible="False"/>
+            
+
+        </Canvas>
+        
+
+    </Grid>
+</UserControl>

@@ -1,0 +1,25 @@
+﻿<Window x:Class="Lot_decide.pages.Config"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Lot_decide.pages"
+        mc:Ignorable="d"
+        Loaded="Window_Loaded"
+         Title="Config" Height="400" Width="600">
+    <Grid>
+        <StackPanel>
+            <TextBlock Text="各フォルダの保存場所を入力してください" FontSize="20" Margin="20,10,0,5" />
+            <TextBlock Text="設定フォルダ" FontSize="20" Margin="20,10,0,5" />
+            <TextBox Name="configRoute"  Width="550" Margin="2" FontSize="20"/>
+            <TextBlock Text="出力フォルダ" FontSize="20" Margin="20,10,0,5" />
+            <TextBox Name="outRoute"  Width="550" Margin="2" FontSize="20"/>
+            <TextBlock Text="メンバーフォルダ" FontSize="20" Margin="20,10,0,5" />
+            <TextBox Name="memberRoute"  Width="550" Margin="2" FontSize="20"/>
+            <StackPanel Grid.Column="1" Orientation="Horizontal" Margin="400,30,0,5">
+                <Button Content="キャンセル" Margin="2" Width="85" FontSize="20" Click="Button_Click"/>
+                <Button Content="保存" Margin="2" Width="85" FontSize="20" Click="Button_Click_1"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>

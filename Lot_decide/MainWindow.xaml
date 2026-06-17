@@ -1,0 +1,114 @@
+﻿<Window x:Class="Lot_decide.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Lot_decide"
+        mc:Ignorable="d"
+         Loaded="Window_Loaded"
+       Title="MainWindow" Height="550" Width="1200">
+    <DockPanel>
+        <Menu DockPanel.Dock="Top" FontSize="20">
+            <MenuItem Header="ファイル">
+                <MenuItem Header="新規作成" Click="Click_NewEdit"/>
+                <MenuItem Header="開く" Click="Click_OpenFile" />
+                <Separator />
+                <MenuItem Header="保存" />
+                <Separator />
+                <MenuItem Header="各種設定"/>
+                <MenuItem Header="品種設定"/>
+            </MenuItem>
+            <MenuItem Header="編集">
+                <MenuItem Header="連番データ作成" Click="Clicr_SeriesNumber" />
+            </MenuItem>
+            <MenuItem Header="オプション" >
+                <MenuItem Header="各種ファイル参照先…" Click="Click_ConfigRoute" />
+                <Separator />
+                <MenuItem Header="新規品種設定" Click="Click_Config_Button2" />
+                <Separator />
+                <MenuItem x:Name="option1Menu" Header="品種のチェックを行う" IsCheckable="True" Checked="cheakTypeStatus_Checked" Unchecked="cheakTypeStatus_Unchecked" />
+                <MenuItem  Header="個片コードを読み込む" IsCheckable="True" Checked="cheakTypeStatus_Checked" Unchecked="cheakTypeStatus_Unchecked" />
+            </MenuItem>
+            <MenuItem Header="デバッグ">
+                <MenuItem Header="COMポート確認" Click="Click_DebugCOM" />
+            </MenuItem>
+        </Menu>
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="31*" />
+                <ColumnDefinition Width="61*"/>
+                <ColumnDefinition Width="18*"/>
+                <ColumnDefinition Width="590*"/>
+                <!-- DataGridが広がる -->
+                <ColumnDefinition Width="300" />
+                <!-- 備考欄の幅（必要に応じて調整） -->
+            </Grid.ColumnDefinitions>
+            <DataGrid Margin="5,5,5,5" 
+	x:Name="dataGrid"
+	Grid.Column="0"
+	AutoGenerateColumns="False"
+	FontSize="20"
+	Grid.ColumnSpan="4" 
+	CanUserAddRows="True"
+    
+			    CellEditEnding="dataGrid_CellEditEnding"
+		        CurrentCellChanged="dataGrid_CurrentCellChanged"
+>
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="ロット番号" Binding="{Binding LotNo.Value}" Width="2*" CanUserSort="False" />
+                    <DataGridTextColumn Header="抵抗値[Ω]" Binding="{Binding Rm_Ohm.Value}" Width="2*" CanUserSort="False" />
+                    <DataGridTextColumn Header="etc" Binding="{Binding Etc.Value}" Width="3*" CanUserSort="False" />
+                    <DataGridTextColumn Header="SN" Binding="{Binding SN.Value}" Width="1*" CanUserSort="False" />
+                    <DataGridTextColumn Header="バーコードデータ" Binding="{Binding BcData.Value}" Width="5*" CanUserSort="False" />
+                    <DataGridTextColumn Header="データ" Binding="{Binding Data.Value}" Width="4*" CanUserSort="False" />
+                   
+                </DataGrid.Columns>
+            </DataGrid>
+            <StackPanel Grid.Column="4" >
+                <StackPanel Grid.Column="1" Orientation="Horizontal" Margin="5">
+                    <TextBox Name="typeBox"  Width="109" Margin="2" FontSize="20"  KeyDown="KeyDown_typeBox"/>
+                    <Button Content="受注残" Margin="2" Width="85" FontSize="20"  Click="Click_Stock" />
+                    <Button Content="設定確認" Margin="2" Width="85" FontSize="20" Click="Click_Config_Button"  />
+                </StackPanel>
+                <GroupBox Margin="5"
+					  Header="備考"
+					  FontSize="20">
+                   
+
+                    <ScrollViewer HorizontalScrollBarVisibility="Auto"
+              VerticalScrollBarVisibility="Disabled">
+                        <StackPanel>
+                        <TextBlock Text="28-00022" Name="Lot"/>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="234" Name="Low_Volt"/>
+                            <TextBlock Text="～" Margin="4,0" />
+                            <TextBlock Text="544" Name="High_Volt"/>
+                        </StackPanel>
+                        <TextBlock Text="ｾｲｺｰｴﾌﾟｿﾝ(BCH)" Name="Customer"/>
+                        <TextBlock Text="KPC-72-7TAO2-EPK" Name="Kc_Type" />
+                        <TextBlock Text="BCH" Name="Etc1"/>
+                        <TextBlock Text=""  Name="Etc2"/>
+                    </StackPanel>
+                    </ScrollViewer>
+                </GroupBox>
+
+
+                <StackPanel Grid.Column="1" Orientation="Horizontal" >
+                    <Button Content="ロット確認" Margin="5"  Width="140" FontSize="20" Click="Click_LotCheak" />
+                    <Button Content="検査証印刷" Margin="5"  Width="140" FontSize="20" Click="Click_Print" />
+                </StackPanel>
+                <StackPanel Grid.Column="1" Orientation="Horizontal" >
+                    <Button Content="データ保存" Margin="5" Width="140" FontSize="20" Click="Click_Save_File" />
+                    <Button Content="データ削除" Margin="5" Width="140" FontSize="20" Click="Click_NewEdit" />
+                </StackPanel>
+                <StackPanel Grid.Column="1" Orientation="Horizontal" >
+                    <ComboBox x:Name="workName" Width="140" Margin="5" FontSize="20">
+           
+           
+                    </ComboBox>
+
+                </StackPanel>
+            </StackPanel>
+        </Grid>
+    </DockPanel>
+</Window>
